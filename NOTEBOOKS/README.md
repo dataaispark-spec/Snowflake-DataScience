@@ -1,6 +1,6 @@
 # NOTEBOOKS
 
-This directory contains Jupyter notebooks for Snowflake DataScience projects.
+This directory contains Jupyter/Colab notebooks for Snowflake DataScience projects.
 
 ## Purpose
 This folder will house various data science notebooks covering:
@@ -9,9 +9,11 @@ This folder will house various data science notebooks covering:
 - Real-time hands-on projects
 - Snowflake integration examples
 
-## Purpose
-- Pricing Range Pridiction using Snowflake
-- 
+## Project details:
+- 1. Pricing Range Pridiction using Snowflake
+- 2.
+- 3.
+- 4.
 ---
 
 # 💎 Predicting Diamond Prices Inside Snowflake with XGBoost: From Raw Data to Real-Time Intelligence
